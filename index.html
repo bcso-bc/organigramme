@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Organigramme Sheriff</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1a237e;
+      margin-bottom: 10px;
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .logo img {
+      width: 120px;
+    }
+
+    .org-chart {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .level {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      background-color: #fff;
+      border: 2px solid #b8860b;
+      border-radius: 8px;
+      padding: 10px 15px;
+      margin: 10px;
+      min-width: 180px;
+      text-align: center;
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+      color: #000;
+      font-weight: bold;
+    }
+
+    .box small {
+      display: block;
+      margin-top: 5px;
+      font-weight: normal;
+      font-size: 13px;
+      color: #555;
+    }
+
+    .lead {
+      border-color: #2e86de;
+      color: #2e86de;
+    }
+
+    .co-lead {
+      border-color: #28b463;
+      color: #28b463;
+    }
+
+    .trainer {
+      border-color: #ca6f1e;
+      color: #ca6f1e;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      background-color: #2e86de;
+      color: white;
+      font-size: 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      margin: 5px;
+    }
+
+    button:hover {
+      background-color: #1b4f72;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">
+    <img src="https://i.goopics.net/x3pgvn.png" alt="BCSO Logo">
+  </div>
+
+  <h1>Organigramme Hiérarchique du Sheriff's Department</h1>
+
+  <div class="org-chart" id="orgChart">
+
+    <div class="level">
+      <div class="box">Sheriff<br><small>Gestion du bureau du Shériff dans tout le comté</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box">Undersheriff<br><small>Gestion du bureau du Shériff dans tout le comté</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box lead">Deputy-Sheriff<br><small>Lead toutes divisions<br>Gestion du bureau du Shériff dans tout le comté</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box lead">Commander<br><small>Commandant de poste Sandy Shore / Paleto<br>Gestion du bureau du Shériff dans tout le comté</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box lead">Capitaine A<br><small>Lead Division<br>Chef de poste Sandy Shore</small></div>
+      <div class="box lead">Capitaine B<br><small>Lead Division<br>Chef de poste Paleto Bay</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box co-lead">Lieutenant A<br><small>Lead ou Co-lead division<br>Chef-Adjoint de poste</small></div>
+      <div class="box co-lead">Lieutenant A<br><small>Lead ou Co-lead division<br>Chef-Adjoint de poste</small></div>
+      <div class="box co-lead">Lieutenant A<br><small>Lead ou Co-lead division<br>Chef-Adjoint de poste</small></div>
+      <div class="box co-lead">Lieutenant B<br><small>Lead ou Co-lead division<br>Chef-Adjoint de poste</small></div>
+      <div class="box co-lead">Lieutenant B<br><small>Lead ou Co-lead division<br>Chef-Adjoint de poste</small></div>
+      <div class="box co-lead">Lieutenant B<br><small>Lead ou Co-lead division<br>Chef-Adjoint de poste</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box trainer co-lead">Sergent A<br><small>Co-lead division<br>Instructeur de terrain<br>Dispatcher</small></div>
+      <div class="box trainer co-lead">Sergent A<br><small>Co-lead division<br>Instructeur de terrain<br>Dispatcher</small></div>
+      <div class="box trainer co-lead">Sergent A<br><small>Co-lead division<br>Instructeur de terrain<br>Dispatcher</small></div>
+      <div class="box trainer co-lead">Sergent A<br><small>Instructeur de terrain<br>Dispatcher</small></div>
+      <div class="box trainer co-lead">Sergent B<br><small>Co-lead division<br>Instructeur de terrain<br>Dispatcher</small></div>
+      <div class="box trainer co-lead">Sergent B<br><small>Co-lead division<br>Instructeur de terrain<br>Dispatcher</small></div>
+      <div class="box trainer co-lead">Sergent B<br><small>Co-lead division<br>Instructeur de terrain<br>Dispatcher</small></div>
+      <div class="box trainer co-lead">Sergent B<br><small>Instructeur de terrain<br>Dispatcher</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box trainer co-lead">Senior Deputy<br><small>Instructeur de patrouille<br>Co-lead division possible<br>Intégration dans une division</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box trainer">Deputy 3<br><small>Instructeur de patrouille<br>Co-lead division possible<br>Intégration dans une division</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box trainer">Deputy 2<br><small>Formateur de patrouille<br>Intégration dans une division</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box">Deputy 1<br><small>Agent ayant fini sa formation</small></div>
+    </div>
+
+    <div class="level">
+      <div class="box">Trainee</div>
+    </div>
+  </div>
+
+  <!-- Boutons de téléchargement -->
+  <div style="text-align: center; margin: 30px;">
+    <button onclick="downloadPNG()">Télécharger en PNG</button>
+    <button onclick="downloadPDF()">Télécharger en PDF</button>
+  </div>
+
+  <!-- Librairies JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+    async function downloadPDF() {
+      const { jsPDF } = window.jspdf;
+      const chart = document.getElementById('orgChart');
+      const canvas = await html2canvas(chart);
+      const imgData = canvas.toDataURL('image/png');
+      const pdf = new jsPDF('p', 'mm', 'a4');
+      const pdfWidth = pdf.internal.pageSize.getWidth();
+      const imgProps = pdf.getImageProperties(imgData);
+      const pdfHeight = (imgProps.height * pdfWidth) / imgProps.width;
+      pdf.addImage(imgData, 'PNG', 0, 10, pdfWidth, pdfHeight);
+      pdf.save('Organigramme_BCSO.pdf');
+    }
+
+    async function downloadPNG() {
+      const chart = document.getElementById('orgChart');
+      const canvas = await html2canvas(chart);
+      const link = document.createElement('a');
+      link.download = 'Organigramme_BCSO.png';
+      link.href = canvas.toDataURL();
+      link.click();
+    }
+  </script>
+
+</body>
+</html>
